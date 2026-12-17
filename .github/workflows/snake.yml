@@ -16,7 +16,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          user_name: drebebb2-hash
+          github_user_name: drebebb2-hash
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
