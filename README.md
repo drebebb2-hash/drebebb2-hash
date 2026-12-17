@@ -8,10 +8,8 @@ Python · FastAPI · LLM apps / RAG · Docker · Linux · Cloudflare Workers
 
 Contact: drebebb2@gmail.com
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea078,4fc197&height=60&section=footer" alt="" width="100%" />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drebebb2-hash/drebebb2-hash/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/drebebb2-hash/drebebb2-hash/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/drebebb2-hash/drebebb2-hash/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drebebb2-hash/drebebb2-hash/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/drebebb2-hash/drebebb2-hash/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/drebebb2-hash/drebebb2-hash/output/pacman-contribution-graph.svg" />
 </picture>
